@@ -1,0 +1,79 @@
+:root {
+  --bg: #07090f;
+  --bg-elevated: rgba(15, 19, 30, 0.78);
+  --bg-card: rgba(17, 22, 34, 0.72);
+  --bg-card-hover: rgba(24, 31, 48, 0.85);
+  --border: rgba(148, 163, 184, 0.14);
+  --border-strong: rgba(148, 163, 184, 0.26);
+  --ink: #f1f5f9;
+  --muted: #94a3b8;
+  --subtle: #64748b;
+  --accent: #f5b942;
+  --accent-soft: rgba(245, 185, 66, 0.14);
+  --cyan: #2dd4bf;
+  --cyan-soft: rgba(45, 212, 191, 0.14);
+  --violet: #818cf8;
+  --danger: #f87171;
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: 'Space Grotesk', 'Plus Jakarta Sans', ui-sans-serif, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  color: var(--ink);
+  background:
+    radial-gradient(900px 500px at 12% -10%, rgba(45, 212, 191, 0.11), transparent 60%),
+    radial-gradient(800px 520px at 88% -8%, rgba(245, 185, 66, 0.11), transparent 58%),
+    radial-gradient(700px 500px at 50% 105%, rgba(99, 102, 241, 0.08), transparent 60%),
+    var(--bg);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+code,
+.mono {
+  font-family: var(--font-mono);
+}
+
+code {
+  padding: 2px 6px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: rgba(15, 23, 42, 0.75);
+  color: var(--cyan);
+  font-size: 0.85em;
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.4);
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.25);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.42);
+}
